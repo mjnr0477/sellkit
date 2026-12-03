@@ -92,7 +92,7 @@ check('Optional Focus mode advances supported direct video only on a real ended 
 check('Live event players are lazy-loaded and released by their visibility observer',
   html.includes("function installLiveEventPlayerObserver(hub)") && html.includes("window.vyboraLivePlayerMutationObserver"));
 check('Offline shell cache has the current version',
-  worker.includes("const CACHE_NAME = 'vybora-shell-v5'"));
+  worker.includes("const CACHE_NAME = 'vybora-shell-v7'"));
 
 check('Service worker does not cache private Supabase REST/auth/storage APIs',
   !/\/(?:rest|auth|storage)\/v1\//i.test(worker));
