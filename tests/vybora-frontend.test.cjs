@@ -641,7 +641,7 @@ test('viewers can understand why a video was recommended without sending watch h
 
 test('offline worker caches the VYBORA stylesheet and serves its last good copy offline', () => {
   const worker = fs.readFileSync(new URL('../service-worker.js', 'file://' + __filename), 'utf8');
-  assert.match(worker, /const CACHE_NAME = 'vybora-shell-v5'/);
+  assert.match(worker, /const CACHE_NAME = 'vybora-shell-v7'/);
   assert.ok(worker.includes("'/design-refresh.css'"));
   assert.ok(worker.includes("url.pathname === '/design-refresh.css'"));
   assert.ok(worker.includes('if (response.ok) await cache.put(request, response.clone())'));
